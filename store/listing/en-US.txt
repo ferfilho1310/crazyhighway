@@ -14,7 +14,7 @@ Swipe left or right to change lanes instantly. But watch out: some cars switch l
 Start at the beach and keep driving through the city, the desert, the snow and the highway at night, headlights on. Each terrain changes the mood and the way you drive: the road gets slippery in the snow!
 
 ⚡ FASTER AND FASTER
-Speed goes up with every terrain. Once it maxes out, the highway fills up: convoys, cars side by side and huge trucks, from box trucks and tankers to car carriers and road trains.
+Speed keeps climbing and the highway keeps filling up: convoys, cars side by side, more potholes and huge trucks, from box trucks and tankers to car carriers and road trains. Sooner or later you'll crash, so try again!
 
 🎯 THERE'S ALWAYS A WAY OUT
 Traffic is generated so there's always a free lane. If you crashed, it was a close one, and you'll want to try again.

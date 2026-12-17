@@ -16,7 +16,12 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..")
 FONT = os.path.join(os.path.dirname(__file__), "fonts", "LuckiestGuy-Regular.ttf")
-OUT = os.path.join(ROOT, "app", "src", "main", "res", "drawable-nodpi", "logo_title.webp")
+RES = os.path.join(ROOT, "app", "src", "main", "res")
+STORE = os.path.join(ROOT, "store")
+VERSIONS = [
+    ("CRAZY", "HIGHWAY", os.path.join(RES, "drawable-nodpi", "logo_title.webp"), os.path.join(STORE, "logo_title_en.png")),
+    ("RODOVIA", "MALUCA", os.path.join(RES, "drawable-pt-rBR-nodpi", "logo_title.webp"), os.path.join(STORE, "logo_title_pt.png")),
+]
 
 S = 4  # pixels por dp
 W, H = 320 * S, 150 * S
@@ -33,17 +38,23 @@ def centered(draw, cy, text, font, offset_y=0, **kw):
     draw.text(((W - w) / 2 - box[0], cy - h / 2 - box[1] + offset_y), text, font=font, **kw)
 
 
-def main():
+def build(top, bottom):
     small = ImageFont.truetype(FONT, 26 * S)
     big = ImageFont.truetype(FONT, 54 * S)
+    # palavra de baixo maior que a largura (ex.: HIGHWAY): reduz até caber
+    probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    size = 54
+    while probe.textlength(bottom, font=big) + 12 * S > W - 16 * S and size > 30:
+        size -= 2
+        big = ImageFont.truetype(FONT, size * S)
     cy = H / 2
     art = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(art)
-    centered(d, cy - 26 * S, "RODOVIA", small, fill=WHITE, stroke_width=5 * S, stroke_fill=INK)
+    centered(d, cy - 26 * S, top, small, fill=WHITE, stroke_width=5 * S, stroke_fill=INK)
     # volume: cópias laranja deslocadas para baixo
     for k in range(6, 0, -1):
-        centered(d, cy + 18 * S, "MALUCA", big, offset_y=k * S, fill=ORANGE, stroke_width=6 * S, stroke_fill=INK)
-    centered(d, cy + 18 * S, "MALUCA", big, fill=YELLOW, stroke_width=6 * S, stroke_fill=INK)
+        centered(d, cy + 18 * S, bottom, big, offset_y=k * S, fill=ORANGE, stroke_width=6 * S, stroke_fill=INK)
+    centered(d, cy + 18 * S, bottom, big, fill=YELLOW, stroke_width=6 * S, stroke_fill=INK)
     art = art.rotate(TILT_DEGREES, resample=Image.BICUBIC, center=(W / 2, cy))
 
     # sombra suave embaixo, para ler bem sobre qualquer terreno
@@ -53,11 +64,16 @@ def main():
     out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     out.paste(shadow, (0, 6 * S), shadow)
     out = Image.alpha_composite(out, art)
-    out = out.crop(out.getbbox())
+    return out.crop(out.getbbox())
 
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    out.save(OUT, "WEBP", lossless=True)
-    print(OUT, out.size)
+
+def main():
+    for top, bottom, app_out, store_out in VERSIONS:
+        out = build(top, bottom)
+        os.makedirs(os.path.dirname(app_out), exist_ok=True)
+        out.save(app_out, "WEBP", lossless=True)
+        out.save(store_out)
+        print(app_out, out.size)
 
 
 if __name__ == "__main__":
