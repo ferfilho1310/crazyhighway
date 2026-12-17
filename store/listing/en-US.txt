@@ -1,0 +1,38 @@
+NAME (max 30):
+Crazy Highway
+
+SHORT DESCRIPTION (max 80):
+Swipe, dodge traffic, avoid potholes and beat your high score!
+
+FULL DESCRIPTION (max 4000):
+Hit the road! In Crazy Highway you drive down a highway packed with cars and potholes, and all it takes is a swipe left or right. Easy to learn, hard to put down.
+
+🚗 SWIPE AND DODGE
+Swipe left or right to change lanes instantly. But watch out: some cars switch lanes without warning, and there are potholes in the way.
+
+🌴 FIVE SCENARIOS
+Start at the beach and keep driving through the city, the desert, the snow and the highway at night, headlights on. Each terrain changes the mood and the way you drive: the road gets slippery in the snow!
+
+⚡ FASTER AND FASTER
+Speed goes up with every terrain. Once it maxes out, the highway fills up: convoys, cars side by side and huge trucks, from box trucks and tankers to car carriers and road trains.
+
+🎯 THERE'S ALWAYS A WAY OUT
+Traffic is generated so there's always a free lane. If you crashed, it was a close one, and you'll want to try again.
+
+🔺 CONES, CARS AND MISSIONS
+Grab cones on the road and trade them for 8 different cars in the garage: hatchback, pickup, taxi, sports car, patrol car, retro van and supercar. Complete missions for extra cones and pull off close calls for bonus points.
+
+🏆 RECORDS
+Beat your best score and your longest distance, and go further every time.
+
+• Lightweight, plays offline
+• No sign-up
+• Music and sound effects you can turn off
+• Free, with ads; rewarded videos are always optional
+
+Buckle up and enjoy the ride!
+
+RELEASE NOTES:
+<en-US>
+First release of Crazy Highway: 5 terrains, big trucks, potholes, missions, 8 cars and records. Enjoy the ride!
+</en-US>

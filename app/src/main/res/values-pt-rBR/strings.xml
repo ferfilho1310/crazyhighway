@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Rodovia Maluca</string>
+
+    <string name="play">Jogar</string>
+    <string name="garage">Garagem</string>
+    <string name="best">Recorde</string>
+    <string name="vibration">Vibração</string>
+    <string name="tap_hint">Deslize o dedo para os lados para trocar de faixa</string>
+
+    <string name="pause">Pausar</string>
+    <string name="paused">Pausado</string>
+    <string name="resume">Continuar</string>
+    <string name="home">Início</string>
+
+    <string name="crashed">Bateu!</string>
+    <string name="fell_in_hole">Caiu no buraco!</string>
+    <string name="score">Pontos</string>
+    <string name="distance">Distância</string>
+    <string name="cones">Cones</string>
+    <string name="record">Recorde</string>
+    <string name="new_record">Novo recorde!</string>
+    <string name="play_again">Jogar de novo</string>
+    <string name="revive_video">Continuar ▶ vídeo</string>
+    <string name="bonus_cones_video">+%1$d cones ▶ vídeo</string>
+    <string name="record_gap">Faltaram %1$d m para o seu recorde!</string>
+    <string name="daily_chest_video">Baú do dia: +%1$d cones ▶ vídeo</string>
+    <string name="privacy_options">Opções de privacidade</string>
+    <string name="meters">%1$d m</string>
+    <string name="total_cones">Total: %1$d cones</string>
+
+    <string name="near_miss">Por pouco! +10</string>
+    <string name="terrain_beach">Bem-vindo à Praia</string>
+    <string name="terrain_city">Bem-vindo à Cidade</string>
+    <string name="terrain_desert">Bem-vindo ao Deserto</string>
+    <string name="terrain_snow">Bem-vindo à Neve</string>
+    <string name="terrain_night">Caiu a noite</string>
+
+    <string name="back">Voltar</string>
+    <string name="previous_car">Carro anterior</string>
+    <string name="next_car">Próximo carro</string>
+    <string name="use_car">Usar</string>
+    <string name="in_use">Em uso</string>
+    <string name="unlock">Desbloquear · %1$d</string>
+    <string name="missing_cones">Faltam %1$d cones</string>
+
+    <string name="car_popular">Popular vermelho</string>
+    <string name="car_hatch_azul">Hatch azul</string>
+    <string name="car_picape">Picape</string>
+    <string name="car_taxi">Táxi</string>
+    <string name="car_esportivo">Esportivo</string>
+    <string name="car_viatura">Viatura</string>
+    <string name="car_van_retro">Van retrô</string>
+    <string name="car_supercarro">Supercarro</string>
+    <string name="missions">Missões</string>
+    <string name="mission_done">Missão concluída!</string>
+    <string name="missions_reward">Missões: +%1$d cones</string>
+    <string name="swap_video">Trocar ▶</string>
+    <string name="music">Música</string>
+    <string name="sounds">Sons</string>
+    <string name="swipe_sensitivity">Sensibilidade do deslize: %1$s</string>
+    <string name="sensitivity_low">Baixa</string>
+    <string name="sensitivity_medium">Média</string>
+    <string name="sensitivity_high">Alta</string>
+    <string name="mission_distance_run">Percorra %1$d m numa corrida</string>
+    <string name="mission_distance_total">Percorra %1$d km no total</string>
+    <string name="mission_cones_run">Colete %1$d cones numa corrida</string>
+    <string name="mission_overtakes_run">Ultrapasse %1$d veículos numa corrida</string>
+    <string name="mission_trucks_total">Ultrapasse %1$d carretas</string>
+    <string name="mission_reach_terrain">Alcance: %1$s</string>
+    <string name="mission_reach_terrain_lap">Alcance: %1$s (volta %2$d)</string>
+    <string name="mission_no_change_run">Percorra %1$d m sem trocar de faixa</string>
+    <plurals name="mission_near_miss_run">
+        <item quantity="one">Faça %d \"Por pouco!\" numa corrida</item>
+        <item quantity="other">Faça %d \"Por pouco!\" numa corrida</item>
+    </plurals>
+    <plurals name="mission_cross_desert">
+        <item quantity="one">Atravesse um deserto inteiro numa corrida</item>
+        <item quantity="other">Atravesse %d desertos inteiros numa corrida</item>
+    </plurals>
+    <string name="name_beach">Praia</string>
+    <string name="name_city">Cidade</string>
+    <string name="name_desert">Deserto</string>
+    <string name="name_snow">Neve</string>
+    <string name="name_night">Noite</string>
+    <string name="settings">Ajustes</string>
+    <string name="close">Fechar</string>
+</resources>

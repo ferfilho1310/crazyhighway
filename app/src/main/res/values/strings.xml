@@ -1,3 +1,87 @@
 <resources>
-    <string name="app_name">crazyhighway</string>
+    <string name="app_name">Crazy Highway</string>
+
+    <string name="play">Play</string>
+    <string name="garage">Garage</string>
+    <string name="best">Best</string>
+    <string name="vibration">Vibration</string>
+    <string name="tap_hint">Swipe left or right to change lanes</string>
+
+    <string name="pause">Pause</string>
+    <string name="paused">Paused</string>
+    <string name="resume">Resume</string>
+    <string name="home">Home</string>
+
+    <string name="crashed">Crash!</string>
+    <string name="fell_in_hole">Into the pothole!</string>
+    <string name="score">Score</string>
+    <string name="distance">Distance</string>
+    <string name="cones">Cones</string>
+    <string name="record">Record</string>
+    <string name="new_record">New record!</string>
+    <string name="play_again">Play again</string>
+    <string name="revive_video">Continue ▶ video</string>
+    <string name="bonus_cones_video">+%1$d cones ▶ video</string>
+    <string name="record_gap">Only %1$d m short of your record!</string>
+    <string name="daily_chest_video">Daily chest: +%1$d cones ▶ video</string>
+    <string name="privacy_options">Privacy options</string>
+    <string name="meters">%1$d m</string>
+    <string name="total_cones">Total: %1$d cones</string>
+
+    <string name="near_miss">Close call! +10</string>
+    <string name="terrain_beach">Welcome to the Beach</string>
+    <string name="terrain_city">Welcome to the City</string>
+    <string name="terrain_desert">Welcome to the Desert</string>
+    <string name="terrain_snow">Welcome to the Snow</string>
+    <string name="terrain_night">Night falls</string>
+
+    <string name="back">Back</string>
+    <string name="previous_car">Previous car</string>
+    <string name="next_car">Next car</string>
+    <string name="use_car">Use</string>
+    <string name="in_use">In use</string>
+    <string name="unlock">Unlock · %1$d</string>
+    <string name="missing_cones">%1$d more cones needed</string>
+
+    <string name="car_popular">Red runabout</string>
+    <string name="car_hatch_azul">Blue hatch</string>
+    <string name="car_picape">Pickup</string>
+    <string name="car_taxi">Taxi</string>
+    <string name="car_esportivo">Sports car</string>
+    <string name="car_viatura">Patrol car</string>
+    <string name="car_van_retro">Retro van</string>
+    <string name="car_supercarro">Supercar</string>
+    <string name="missions">Missions</string>
+    <string name="mission_done">Mission complete!</string>
+    <string name="missions_reward">Missions: +%1$d cones</string>
+    <string name="swap_video">Swap ▶</string>
+    <string name="music">Music</string>
+    <string name="sounds">Sounds</string>
+    <string name="swipe_sensitivity">Swipe sensitivity: %1$s</string>
+    <string name="sensitivity_low">Low</string>
+    <string name="sensitivity_medium">Medium</string>
+    <string name="sensitivity_high">High</string>
+    <string name="mission_distance_run">Drive %1$d m in one run</string>
+    <string name="mission_distance_total">Drive %1$d km in total</string>
+    <string name="mission_cones_run">Collect %1$d cones in one run</string>
+    <string name="mission_overtakes_run">Pass %1$d vehicles in one run</string>
+    <string name="mission_trucks_total">Pass %1$d trucks</string>
+    <string name="mission_reach_terrain">Reach the %1$s</string>
+    <string name="mission_reach_terrain_lap">Reach the %1$s (lap %2$d)</string>
+    <string name="mission_no_change_run">Drive %1$d m without changing lanes</string>
+    <plurals name="mission_near_miss_run">
+        <item quantity="one">Make %d close call in one run</item>
+        <item quantity="other">Make %d close calls in one run</item>
+    </plurals>
+    <plurals name="mission_cross_desert">
+        <item quantity="one">Cross a whole desert in one run</item>
+        <item quantity="other">Cross %d whole deserts in one run</item>
+    </plurals>
+    <string name="name_beach">Beach</string>
+    <string name="name_city">City</string>
+    <string name="name_desert">Desert</string>
+    <string name="name_snow">Snow</string>
+    <string name="name_night">Night</string>
+    <string name="settings">Settings</string>
+    <string name="close">Close</string>
 </resources>

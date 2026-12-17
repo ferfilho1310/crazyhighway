@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "crazyhighway"
 include(":app")
+include(":core:game")

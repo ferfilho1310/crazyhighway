@@ -1,0 +1,21 @@
+# 003 — Tarefas
+
+- [x] T201 `Terrain` e `TerrainSchedule` — testes
+- [x] T202 `DifficultyCurve` — testes (rampa, teto, fase de fluxo só depois do teto)
+- [x] T203 Regra de justiça no gerador (corredor, intervalo mínimo) — testes
+- [x] T204 Gerador com pesos por terreno, pares lado a lado e carretas
+- [x] T205 Aviso de carreta — teste (≥ 1,5 s antes de aparecer)
+- [x] T206 Modificadores: Neve (troca 20% mais lenta), Noite (visão 15% menor)
+- [x] T207 Bot perfeito: 20.000 m sem morrer (500 sementes medidas; 120 no teste automático)
+- [x] T208 Bot casual: calibração (ver spec)
+- [x] T209 Paletas com transição no fim de cada terreno
+- [x] T210 Decoração dos 5 terrenos
+- [x] T211 4 carretas (baú, tanque, cegonha, bitrem)
+- [x] T212 Placa na pista e aviso de terreno no HUD (a seta de carreta foi retirada depois, a pedido)
+- [x] T213 Farol do jogador e janelas acesas na Noite
+- [x] T214 Previews por terreno
+- [ ] T215 Teste no celular: 60 fps na Cidade (terreno com mais objetos)
+- [x] T217 Buracos (H7) — testes (nunca no corredor, nunca no respiro, cair acaba a corrida, carro some)
+- [x] T218 Velocidade inicial 26 m/s e recalibração
+- [x] T216 Carros que trocam de faixa sem aviso (H6) — testes (corredor nunca fecha, tempo de reação ≥ 0,87 s)
+- [x] T219 Dificuldade contínua (velocidade, densidade, buracos e carros entre fileiras crescem com a distância) — testes (velocidade sobe sempre, intervalo nunca abaixo do justo, pista mais cheia com a distância, ninguém passa de 8 km no bot casual)
